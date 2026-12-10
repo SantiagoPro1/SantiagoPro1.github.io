@@ -24,11 +24,10 @@
 
 | Year | Competition | Project | Result |
 |------|------------|---------|--------|
+| 2026 | InnovaTecNM | NAVIA | Participant |
+| 2025 | FEMECI Colima | — | Participant |
 | 2024 | Techstars Startup Weekend AgriFuture & WaterTech | GEOMA | 1st Place |
 | 2023 | IAFest — Tourism Track · TecNM Campus Colima | Dragonbin | 1st Place |
-| 2023 | Techstars Startup Weekend Colima | — | 1st Place |
-| 2025 | FEMECI Colima | — | Participant |
-| 2026 | InnovaTecNM | NAVIA | Participant |
 
 ---
 
